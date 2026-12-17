@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>User Data Deletion — Learn the Lingo</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #0e9594;
+      --danger: #e11d48;
+      --danger-soft: #fff1f2;
+      --accent-soft: #e6f7f7;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0c0d12;
+        --card: #161822;
+        --text: #f8fafc;
+        --muted: #94a3b8;
+        --border: #26293a;
+        --accent: #16b8a8;
+        --danger: #fb7185;
+        --danger-soft: #2b1117;
+        --accent-soft: #102a28;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 28px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--danger-soft);
+      color: var(--danger);
+      font-weight: 700;
+      font-size: 12px;
+      letter-spacing: 0.04em;
+      padding: 4px 12px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    h1 { margin: 0 0 6px; font-size: 28px; line-height: 1.25; }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 24px; }
+    h2 {
+      margin-top: 26px;
+      margin-bottom: 10px;
+      font-size: 19px;
+      color: var(--accent);
+    }
+    p, li { font-size: 15px; }
+    ol, ul { padding-left: 22px; margin: 8px 0 16px; }
+    li { margin-bottom: 8px; }
+    a { color: var(--accent); font-weight: 600; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .step-box {
+      background: var(--accent-soft);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin: 14px 0;
+    }
+    .cta-btn {
+      display: inline-block;
+      margin-top: 8px;
+      background: var(--accent);
+      color: #ffffff !important;
+      padding: 11px 18px;
+      border-radius: 12px;
+      font-weight: 700;
+      text-decoration: none !important;
+    }
+    footer {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <span class="badge">Account &amp; Data Deletion</span>
+    <h1>User Data Deletion Instructions</h1>
+    <div class="meta">
+      App: <strong>Learn the Lingo</strong> (<code>com.learnthelingo.app</code>) &nbsp;·&nbsp; Updated: December 18, 2026
+    </div>
+
+    <p>
+      You can permanently delete your <strong>Learn the Lingo</strong> data at any time using
+      either of the two options below. This covers accounts created via <strong>Google Sign-In</strong>,
+      <strong>Facebook Login</strong>, or <strong>Email &amp; Password</strong>.
+    </p>
+
+    <h2>Option 1: Instant Deletion Inside the App</h2>
+    <div class="step-box">
+      <ol style="margin:0;">
+        <li>Open the <strong>Learn the Lingo</strong> app on your Android device.</li>
+        <li>Tap the <strong>Profile</strong> tab in the bottom navigation bar.</li>
+        <li>Scroll down to the <strong>Privacy</strong> section and tap <strong>Delete My Data</strong>.</li>
+        <li>Confirm by tapping <strong>Delete Everything</strong>.</li>
+      </ol>
+    </div>
+    <p>
+      This immediately and permanently erases all local learning progress, XP, streaks, gems,
+      profile details, cached courses, reminders, and Billu memory from your device.
+    </p>
+
+    <h2>Option 2: Request Complete Server &amp; Account Deletion via Email</h2>
+    <p>
+      If you signed in with Google, Facebook, or Email &amp; Password (or have already uninstalled
+      the app) and want all server-side records permanently deleted, email our support team:
+    </p>
+    <div class="step-box">
+      <p style="margin:0 0 8px;">
+        <strong>Support Email:</strong> <a href="mailto:gsr9326@gmail.com">gsr9326@gmail.com</a><br />
+        <strong>Subject:</strong> <code>Data Deletion Request — Learn the Lingo</code><br />
+        <strong>Include:</strong> The email address (or Google/Facebook account email) used in the app.
+      </p>
+      <a class="cta-btn" href="mailto:gsr9326@gmail.com?subject=Data%20Deletion%20Request%20%E2%80%94%20Learn%20the%20Lingo&body=Please%20delete%20my%20Learn%20the%20Lingo%20account%20and%20all%20associated%20data.%0A%0AAccount%20Email%3A%20">
+        Email Data Deletion Request
+      </a>
+    </div>
+
+    <h2>What Data Is Deleted &amp; Timeline</h2>
+    <ul>
+      <li><strong>Deleted permanently:</strong> Your authentication account (Google/Facebook/Email), stored profile name and email, FCM push notification tokens, referral records, and submitted reports/course requests.</li>
+      <li><strong>Processing time:</strong> All verified email deletion requests are completed within <strong>7 business days</strong>, and you will receive a confirmation reply once finished.</li>
+      <li><strong>Billing records:</strong> Any in-app purchases or subscriptions are managed directly by Google Play; you can cancel active subscriptions in the Google Play Store under <em>Payments &amp; subscriptions</em>.</li>
+    </ul>
+
+    <footer>
+      <span>&copy; 2026 Learn the Lingo</span>
+      <span><a href="./privacy-policy.html">View Privacy Policy</a></span>
+    </footer>
+  </main>
+</body>
+</html>
